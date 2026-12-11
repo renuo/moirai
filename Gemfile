@@ -15,7 +15,8 @@ group :development, :test do
   gem "pg"
   gem "rake"
   gem "dotenv"
-  gem "minitest"
+  # Rails < 8.1 test runner is incompatible with minitest 6
+  gem "minitest", "< 6"
   gem "standard"
   gem "appraisal"
   gem "better_errors"
