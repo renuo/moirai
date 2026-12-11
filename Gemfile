@@ -25,6 +25,7 @@ group :development, :test do
 end
 
 group :test do
-  gem "capybara"
+  # Chrome 158+ breaks reset! in capybara 3.40.0 (teamcapybara/capybara#2865); use the release once 3.41 is out
+  gem "capybara", github: "teamcapybara/capybara", ref: "2171fc39b83c8711bd7d9db84785e729f4c5f466"
   gem "selenium-webdriver"
 end
