@@ -22,7 +22,7 @@ blocks:
           - sem-version ruby $(cat .ruby-version) -f
           - cache restore
           - bundle config set path 'vendor/bundle'
-          - bundle install -j 4
+          - bundle install
           - cache store
       jobs:
         - name: linter
